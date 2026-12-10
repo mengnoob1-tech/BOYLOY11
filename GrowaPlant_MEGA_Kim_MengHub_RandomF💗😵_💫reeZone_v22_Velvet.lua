@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════════════════════
--- 🚀 AUTO2-OPEN BOOTSTRAP: GrowaPlant MEGA + Anti-Lag + Auto Rejoin (v9 UI/boot fixes)
+-- 🚀 AUTO22-OPEN BOOTSTRAP: GrowaPlant MEGA + Anti-Lag + Auto Rejoin (v9 UI/boot fixes)
 -- • រត់ម្តងដំបូង → រក្សាទុក script ក្នុង workspace executor ដោយស្វ័យប្រវត្តិ
 -- • ក្រោយ rejoin / teleport → script បើករត់ឡើងវិញដោយខ្លួនឯង (queue_on_teleport)
 -- • ចង់ឲ្យបើកពេលចូលហ្គេមដោយមិនចាំបាច់ paste: ដាក់ឯកសារនេះក្នុងថត autoexec របស់ executor
